@@ -15,6 +15,7 @@
     "**/*.ts",
     "**/*.tsx",
     ".expo/types/**/*.ts",
-    "expo-env.d.ts"
-  ]
+    "expo-env.d.ts",
+    "nativewind-env.d.ts"
+, "src/app/(tabs)/home.jsx", "src/app/(auth)/signup.jsx", "src/app/(auth)/signin.jsx", "src/app/(tabs)/profile.jsx", "src/app/(tabs)/history.jsx"  ]
 }
